@@ -2,7 +2,7 @@
 title:  ""
 layout: single
 type: pages
-permalink: /learningplatform/
+permalink: /coursemodules/
 author_profile: true
 header:
   show_title: false
