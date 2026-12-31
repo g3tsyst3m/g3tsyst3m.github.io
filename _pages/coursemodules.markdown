@@ -2,7 +2,7 @@
 title:  ""
 layout: single
 type: pages
-permalink: /coursemodules/
+permalink: /learningplatform/
 author_profile: true
 header:
   show_title: false
@@ -10,10 +10,10 @@ header:
 
 **Time to take your learning to the next level! 😸**
 
-G3tsyst3m's Learning Platform Info 🖥️
+G3tsyst3m's Learning Platform Course Offerings (See Link Below!) 🖥️
 -
 
-🖥️ [Learning Platform Login](https://learn.g3tsyst3m.com)
+🖥️ [Courses Offered](https://www.getsystemlabs.com/training/)
 
 I have a learning platform I designed for custom tailored content you can learn at your own pace, on-demand. Includes full source code, videos, the works. Check it out!
 
@@ -27,8 +27,6 @@ I have a learning platform I designed for custom tailored content you can learn 
 
 💎 15% discount for Diamond Tier Subscribers
 
-🖥️ [UAC Bypass Techniques Deep Dive - DEMO](https://ko-fi.com/s/b747e60049)
+🖥️ [Learning Platform Login](https://learn.g3tsyst3m.com)
 
-🖥️[UAC Bypass Techniques Deep Dive - FULL COURSE](https://ko-fi.com/s/74f54c0d4d)
-
-<img src="https://raw.githubusercontent.com/g3tsyst3m/g3tsyst3m.github.io/refs/heads/master/assets/images/uacbyp_course.png">
+<img src="https://raw.githubusercontent.com/g3tsyst3m/g3tsyst3m.github.io/refs/heads/master/assets/images/ia_card.png">
