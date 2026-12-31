@@ -12,7 +12,7 @@ G3tSyst3m's Infosec Research and Development blog:
 
 <center><img src="https://github.com/user-attachments/assets/a345cea1-5afe-42da-b47a-ff52f64994d2" style="width:75%;"></center>
 
-Security Leader, Security Researcher and all around Cyber Enthusiast.  I'm fairly low profile, but try and share useful info from time to time.  I've worked in Infosec for over a decade, and have an (ISC)2 CISSP certification.  My programming fluency is centered around Python, C/C++, and x86/x64 assembly.  
+Security Leader, Security Researcher and all around Cyber Enthusiast.  I'm also the proud founder of GetSystem Labs, LLC where I hope to take my research to the next level and provide full blown offensive security courses!  I've got two fully furnished course modules ready to go to-date.  More on the Horizon :) 
 
 The focus on this blog will largely be on offensive security tools and malware research. Outside of the blog, I also share detailed, on-demand video walkthroughs, breaking down tools and concepts shared throughout several of my blog posts via my ko-fi membership. 😸 I also share exclusive content not on my blog via ko-fi.
 
