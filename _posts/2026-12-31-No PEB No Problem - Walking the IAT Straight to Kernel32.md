@@ -25,8 +25,8 @@ I've been on the other side of that equation long enough to say: **there's anoth
 
 Look, PEB walking works. But it comes with baggage:
 
-- **Structure drift.** The loader data structures are undocumented. Every Windows release is a coin flip on whether your offsets still land on the right fields.
-- **Pointer chasing.** You're dereferencing a chain of kernel-owned structures in userland. Any EDR that hooks or monitors those reads sees a PEB walk from a mile away.
+- **Structure drift.** The PEB and loader data structures are undocumented. Microsoft explicitly warns that the layout can change, so hardcoded offsets are a coin flip across Windows builds.
+- **Pointer chasing.** You’re walking a chain of OS-maintained structures that live in userland. Any EDR that hooks or monitors those reads (or just signatures the classic gs:[0x60] → Ldr → InMemoryOrderModuleList pattern) sees a PEB walk from a mile away.
 - **It's the default.** Blue teams know it, yara rules know it, and it's highly likely every x86/x64 shellcoding course you bought teaches it.
 
 The Import Address Table, by contrast, is **static, documented, and always there**. Every EXE linked with the CRT imports kernel32.dll: the CRT itself pulls it in. And the IAT is just data inside the image you're already running in: no kernel structures, no pointer chains through loader internals, just arithmetic on PE headers.
